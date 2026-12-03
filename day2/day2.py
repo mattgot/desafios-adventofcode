@@ -5,7 +5,6 @@ def calcular_distancia(programa: str) -> int:
     posicao_atual = cores["r"]
     distancia_total = 0
 
-    # "".join(programa.split()) remove quebras de linha no início, meio ou fim
     for cor in "".join(programa.split()):
         destino = cores[cor]
         if destino > posicao_atual:
